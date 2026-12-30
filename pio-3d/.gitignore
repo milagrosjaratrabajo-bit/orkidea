@@ -1,0 +1,4 @@
+out/
+node_modules/
+cuadros/
+__pycache__/
